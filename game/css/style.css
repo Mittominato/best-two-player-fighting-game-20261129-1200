@@ -1,0 +1,52 @@
+/* Ember vs Tide — page chrome around the canvas. The game itself is drawn
+   on the canvas; this sheet only centres it and keeps the page dark. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0b16;
+  color: #e8e6df;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+#stage-wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #141021;
+  border: 3px solid #3a2f5e;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(90, 60, 180, 0.35), 0 12px 40px rgba(0, 0, 0, 0.6);
+  image-rendering: auto;
+}
+
+#hint {
+  margin: 0;
+  max-width: 1280px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #9d97b8;
+  text-align: center;
+}
+
+#game:focus-visible {
+  outline: 3px solid #ffb347;
+  outline-offset: 3px;
+}
+
+.noscript {
+  color: #ffb347;
+  font-size: 15px;
+  text-align: center;
+}
